@@ -1,0 +1,49 @@
+# ==========================================
+# gitignore for Bacterial Pangenomics Analysis
+# ==========================================
+
+# 1. Archives and Raw Data
+*.zip
+*.tar.gz
+*.gz
+*.tar
+
+# 2. Sequence Formats (Genomics)
+*.fasta
+*.fna
+*.fa
+*.gff
+*.gff3
+
+# 3. Anvi'o Databases and Outputs
+*.db
+external-genomes.txt
+genomes.txt
+
+# 4. Large Panaroo Outputs and Intermediate Files
+*.gml
+*.csv
+*.clstr
+*combined_DNA_CDS.fasta
+*combined_protein_CDS.fasta
+*combined_protein_cdhit_out.txt
+
+# 5. Temporary Pipeline Folders
+01_panaroo/input/
+01_panaroo/processed/
+02_anvio/01_pangenome/
+02_anvio/fana/
+temporal_study/raw_data/
+temporal_study/fasta_genomes/
+temporal_study/gff_genomes/
+temporal_study/prokka_output/
+temporal_study/panaroo_results/
+temporal_study/logs/
+
+# 6. System & Editor Clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
+*.log
